@@ -1,0 +1,23 @@
+{
+  "name": "Tiên Nữ Me Tây 👑 Tổng Tài AI",
+  "short_name": "Tiên Nữ Me Tây",
+  "description": "App học tiếng Anh hệ nằm thở dành riêng cho Tiên Nữ lười học mê Tổng Tài AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF0F7",
+  "theme_color": "#FF1493",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

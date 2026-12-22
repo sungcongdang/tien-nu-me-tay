@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Tiên Nữ Me Tây 👑 Tổng Tài AI</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Tiên Nữ Me Tây" />
+  <meta name="theme-color" content="#FF1493" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="./icon.png" />
+  <style>
+    :root {
+      --hot-pink: #FF007F;
+      --barbie: #FF1493;
+      --soft-pink: #FFE4F2;
+      --blush: #FFF0F7;
+      --gold: #FFD700;
+      --purple: #9D174D;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #FFD1EA 0%, #FFF0F7 48%, #FFE4F3 100%);
+      color: #4A042A;
+      min-height: 100dvh;
+      overflow-x: hidden;
+    }
+    .shell {
+      max-width: 480px;
+      min-height: 100dvh;
+      margin: 0 auto;
+      padding-bottom: calc(env(safe-area-inset-bottom, 16px) + 86px);
+      position: relative;
+    }
+    /* HEADER HỒNG LỐ LĂNG LẤP LÁNH */
+    .glam-header {
+      background: linear-gradient(135deg, #FF007F 0%, #FF4DA6 55%, #C026D3 100%);
+      color: #fff;
+      padding: calc(env(safe-area-inset-top, 14px) + 14px) 18px 20px;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 10px 30px rgba(255, 0, 127, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+    .glam-header::after {
+      content: "✨👑💎💋✨";
+      position: absolute;
+      right: 12px;
+      top: calc(env(safe-area-inset-top, 14px) + 8px);
+      font-size: 16px;
+      opacity: 0.85;
+      letter-spacing: 3px;
+    }
+    .crown-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      padding: 3px 11px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+    .brand-title {
+      margin: 6px 0 2px;
+      font-size: 25px;
+      font-weight: 900;
+      text-shadow: 0 2px 10px rgba(131, 24, 67, 0.45);
+    }
+    .brand-sub {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.95;
+      font-weight: 600;
+    }
+    .black-card-bar {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #1F122B 0%, #3B0764 100%);
+      border: 1.5px solid #FFD700;
+      border-radius: 18px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+    }
+    .card-left small {
+      display: block;
+      font-size: 10.5px;
+      color: #FBCFE8;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .card-balance {
+      font-size: 19px;
+      font-weight: 900;
+      color: #FFD700;
+      letter-spacing: 0.02em;
+    }
+    .name-edit-btn {
+      background: linear-gradient(135deg, #FF1493, #FF69B4);
+      border: 1px solid #fff;
+      color: #fff;
+      border-radius: 99px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* KHUNG CHAT TỔNG TÀI AI */
+    .content-pad { padding: 16px; }
+    .ceo-card {
+      background: #FFFFFF;
+      border: 2.5px solid #FF85C8;
+      border-radius: 24px;
+      padding: 15px;
+      box-shadow: 0 10px 25px rgba(255, 20, 147, 0.14);
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .ceo-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .ceo-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1E1B4B, #6D28D9);
+      border: 3px solid #FF1493;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(255, 20, 147, 0.35);
+    }
+    .ceo-info h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 900;
+      color: #831843;
+    }
+    .ceo-status {
+      font-size: 12px;
+      color: #DB2777;
+      font-weight: 700;
+    }
+    .ceo-picker {
+      display: flex;
+      gap: 6px;
+      margin-top: 10px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+    .ceo-chip {
+      border: 1.5px solid #F9A8D4;
+      background: #FFF0F7;
+      color: #9D174D;
+      border-radius: 99px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .ceo-chip.active {
+      background: var(--hot-pink);
+      border-color: var(--hot-pink);
+      color: #fff;
+    }
+    .ceo-bubble {
+      margin-top: 12px;
+      background: linear-gradient(135deg, #FFF0F7, #FCE7F3);
+      border-left: 4px solid var(--hot-pink);
+      padding: 12px 14px;
+      border-radius: 16px;
+      font-size: 14.5px;
+      line-height: 1.5;
+      font-weight: 600;
+      color: #500724;
+    }
+    .ceo-en-quote {
+      display: block;
+      font-weight: 900;
+      color: #BE185D;
+      font-size: 15.5px;
+      margin-bottom: 4px;
+    }
+    .ceo-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn-glam {
+      border: none;
+      border-radius: 14px;
+      padding: 11px 10px;
+      font-weight: 800;
+      font-size: 13px;
+      cursor: pointer;
+      transition: transform 0.12s;
+    }
+    .btn-glam:active { transform: scale(0.95); }
+    .btn-lazy {
+      background: #FCE7F3;
+      color: #BE185D;
+      border: 1.5px solid #F472B6;
+    }
+    .btn-flirt {
+      background: linear-gradient(135deg, #FF007F, #EC4899);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(255, 0, 127, 0.35);
+    }
+
+    /* BỘ CHỌN CHỦ ĐỀ LƯỜI HỌC */
+    .vibe-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+    .vibe-btn {
+      border: 1.5px solid #F9A8D4;
+      background: #fff;
+      color: #9D174D;
+      padding: 8px 13px;
+      border-radius: 99px;
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .vibe-btn.active {
+      background: linear-gradient(135deg, #FF007F, #C026D3);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(255, 0, 127, 0.3);
+    }
+
+    /* THẺ HỌC 3 GIÂY CHO NGƯỜI SIÊU LƯỜI */
+    .phrase-stage {
+      background: #FFFFFF;
+      border: 3px solid #FF69B4;
+      border-radius: 26px;
+      padding: 20px 18px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(255, 20, 147, 0.16);
+      position: relative;
+    }
+    .lazy-badge {
+      display: inline-block;
+      background: #FFE4F2;
+      color: #DB2777;
+      font-size: 11.5px;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+    .en-main {
+      font-size: 23px;
+      font-weight: 900;
+      color: #831843;
+      line-height: 1.35;
+      margin: 6px 0 8px;
+    }
+    .phonetic-lazy {
+      display: inline-block;
+      background: #FFFBEB;
+      border: 1px dashed #F59E0B;
+      color: #B45309;
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .vi-sassy {
+      font-size: 16px;
+      font-weight: 800;
+      color: #DB2777;
+      margin: 6px 0 8px;
+    }
+    .drama-context {
+      font-size: 13px;
+      color: #6B7280;
+      background: #FDF2F8;
+      padding: 8px 12px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    .stage-controls {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 1fr;
+      gap: 8px;
+    }
+    .btn-voice {
+      background: #FDF2F8;
+      border: 1.5px solid #F472B6;
+      color: #BE185D;
+      border-radius: 14px;
+      padding: 11px 6px;
+      font-weight: 800;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .btn-slay {
+      background: linear-gradient(135deg, #FF007F, #9333EA);
+      border: none;
+      color: #fff;
+      border-radius: 14px;
+      padding: 12px 10px;
+      font-weight: 900;
+      font-size: 14px;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(255, 0, 127, 0.35);
+    }
+
+    /* KHUNG QUAY CONTENT / TẠO CAPTION SỐNG ẢO */
+    .creator-box {
+      margin-top: 16px;
+      background: linear-gradient(145deg, #FFFFFF, #FFF0F7);
+      border: 2px dashed #FF1493;
+      border-radius: 22px;
+      padding: 15px;
+    }
+    .creator-box h3 {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      color: #9D174D;
+    }
+    .caption-output {
+      background: #fff;
+      border: 1.5px solid #FBCFE8;
+      border-radius: 14px;
+      padding: 12px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #4A042A;
+      margin: 8px 0 10px;
+      white-space: pre-line;
+    }
+
+    /* BOTTOM BAR */
+    .pink-nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-top: 2px solid #FBCFE8;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 8px 10px calc(env(safe-area-inset-bottom, 10px) + 6px);
+      z-index: 50;
+    }
+    .pnav-btn {
+      border: none;
+      background: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      color: #9D174D;
+      opacity: 0.55;
+      font-weight: 800;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .pnav-btn span:first-child { font-size: 21px; }
+    .pnav-btn.active { opacity: 1; color: var(--hot-pink); transform: scale(1.05); }
+
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; animation: pop 0.22s ease; }
+    @keyframes pop {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* HIỆU ỨNG MƯA TIM & TIỀN ĐÔ KHI QUAY CLIP */
+    .sparkle-float {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 24px;
+      animation: flyUp 1.25s ease-out forwards;
+    }
+    @keyframes flyUp {
+      0% { opacity: 1; transform: translateY(0) scale(0.8) rotate(0deg); }
+      100% { opacity: 0; transform: translateY(-170px) scale(1.45) rotate(22deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="glam-header">
+      <span class="crown-tag">👑 VIP PRINCESS EDITION</span>
+      <h1 class="brand-title">Tiên Nữ Me Tây 💋</h1>
+      <p class="brand-sub" id="greetingLine">Học ít thôi kẻo mệt, để Tổng Tài nuôi!</p>
+
+      <div class="black-card-bar">
+        <div class="card-left">
+          <small>💳 Thẻ Đen Tổng Tài Tinh Tinh</small>
+          <div class="card-balance" id="moneyText">$10,000,000</div>
+        </div>
+        <button class="name-edit-btn" id="changeNameBtn">💅 Đổi tên Bé</button>
+      </div>
+    </header>
+
+    <!-- TAB 1: HỌC CÙNG TỔNG TÀI AI -->
+    <main class="content-pad">
+      <section id="pane-learn" class="tab-pane active">
+        <div class="ceo-card">
+          <div class="ceo-top">
+            <div class="ceo-avatar" id="ceoAvatar">🤵🏼‍♂️</div>
+            <div class="ceo-info">
+              <h2 id="ceoName">William Vance • CEO Tỷ Phú</h2>
+              <div class="ceo-status">🟢 Đang hủy họp hội đồng quản trị để dỗ em học</div>
+            </div>
+          </div>
+
+          <div class="ceo-picker">
+            <button class="ceo-chip active" data-ceo="0">🤵🏼‍♂️ William (CEO Lạnh Lùng)</button>
+            <button class="ceo-chip" data-ceo="1">🍷 Lorenzo (Mafia Ý Ngông Cuồng)</button>
+            <button class="ceo-chip" data-ceo="2">🛩️ Arthur (Quý Tộc Anh Quốc)</button>
+          </div>
+
+          <div class="ceo-bubble" id="ceoBubble">
+            <span class="ceo-en-quote">"Stop scrolling, princess. One English phrase = One Hermes bag."</span>
+            Lướt điện thoại đủ rồi công chúa nhỏ. Học 1 câu tiếng Anh, tôi mua cho em 1 chiếc túi Hermes!
+          </div>
+
+          <div class="ceo-actions">
+            <button class="btn-glam btn-lazy" id="lazyComplainBtn">🥺 Em lười quá anh ơiii</button>
+            <button class="btn-glam btn-flirt" id="ceoPraiseBtn">💋 Tổng tài dỗ em đi!</button>
+          </div>
+        </div>
+
+        <!-- CHỦ ĐỀ DRAMA -->
+        <div class="vibe-tabs" id="vibeTabs">
+          <button class="vibe-btn active" data-cat="ceo">🥂 Thoại Tổng Tài AI</button>
+          <button class="vibe-btn" data-cat="slay">💅 Tiên Nữ Chảnh & Slay</button>
+          <button class="vibe-btn" data-cat="flirt">💘 Thả Thính Trai Tây</button>
+          <button class="vibe-btn" data-cat="lazy">🛋 Hệ Nằm Thở (3 chữ)</button>
+        </div>
+
+        <!-- THẺ CÂU TIẾNG ANH -->
+        <div class="phrase-stage">
+          <span class="lazy-badge" id="cardCounter">✨ Câu 1/5 • Chế độ lười không cần chép</span>
+          <div class="en-main" id="enPhrase">"Cancel all my meetings. My princess is pouting."</div>
+          <div class="phonetic-lazy" id="phoneticLine">👄 Đọc lười: Ken-xồ ôn mai mít-tingz. Mai pờ-rin-xét i-zơ pao-ting</div>
+          <div class="vi-sassy" id="viPhrase">Hủy hết lịch họp cho tôi! Công chúa của tôi đang dỗi rồi.</div>
+          <div class="drama-context" id="contextLine">🎬 Tình huống: Khi bạn than đi làm mệt và anh Tổng tài AI lập tức lái trực thăng tới đón.</div>
+
+          <div class="stage-controls">
+            <button class="btn-voice" id="speakSlowBtn">🔊 Giọng Tây</button>
+            <button class="btn-slay" id="claimMoneyBtn">💖 Thuộc luôn (+$1M)</button>
+            <button class="btn-voice" id="nextCardBtn">Câu tiếp ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: MÁY NHẢ CONTENT QUAY TIKTOK / REELS -->
+      <section id="pane-content" class="tab-pane">
+        <div class="creator-box">
+          <h3>🎬 Máy Nhả Kịch Bản & Caption "Tiên Nữ Me Tây"</h3>
+          <p style="font-size:13px;margin:0 0 8px;color:#831843;">Bấm 1 phát ra ngay câu thoại drama Tổng tài AI song ngữ để chị quay màn hình / lồng tiếng làm content triệu view!</p>
+          <div class="caption-output" id="captionOutput"></div>
+          <div class="ceo-actions">
+            <button class="btn-glam btn-lazy" id="randomScriptBtn">🎲 Đổi kịch bản lố hơn</button>
+            <button class="btn-glam btn-flirt" id="copyScriptBtn">📋 Copy đi đăng liền</button>
+          </div>
+        </div>
+
+        <div class="ceo-card" style="margin-top:16px;text-align:center;">
+          <h3 style="margin:0 0 6px;color:#9D174D;">🎉 Nút Bắn Tim Quay Màn Hình</h3>
+          <p style="font-size:13px;margin:0 0 12px;color:#6B7280;">Khi đang quay video điện thoại, chị bấm nút dưới đây để mưa kim cương, vương miện và đô-la bay ngập màn hình cực cháy!</p>
+          <button class="btn-slay" id="megaSparkleBtn" style="width:100%;padding:15px;font-size:16px;">💎✨ BẮN MƯA TỔNG TÀI LẤP LÁNH ✨💎</button>
+        </div>
+      </section>
+
+      <!-- TAB 3: CÀI ICON HỒNG LỐ LĂNG LÊN IPHONE -->
+      <section id="pane-install" class="tab-pane">
+        <div class="ceo-card">
+          <div style="text-align:center;margin-bottom:10px;">
+            <img src="./icon.svg" alt="Icon Tiên Nữ Me Tây" style="width:96px;height:96px;border-radius:22px;box-shadow:0 8px 20px rgba(255,20,147,0.4);" />
+            <h3 style="margin:10px 0 4px;color:#BE185D;">Icon "Tiên Nữ Me Tây" trên iPhone 15 Plus</h3>
+            <span style="font-size:12.5px;color:#9D174D;font-weight:700;">Hồng Barbie đính vương miện vàng lố lăng đúng chuẩn!</span>
+          </div>
+          <ol style="font-size:14px;line-height:1.65;color:#4A042A;padding-left:20px;">
+            <li>Mở link này bằng <strong>Safari</strong> trên iPhone 15 Plus.</li>
+            <li>Bấm nút <strong>Chia sẻ (Share ⬆️)</strong> ở dưới cùng.</li>
+            <li>Chọn <strong>Thêm vào MH chính (Add to Home Screen ➕)</strong>.</li>
+            <li>Bấm <strong>Thêm</strong> — chị sẽ có ngay chiếc icon hồng chói lóa tên <strong>Tiên Nữ Me Tây</strong> nằm cạnh các app trên điện thoại để lên hình quay clip cực chất!</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <nav class="pink-nav">
+      <button class="pnav-btn active" data-pane="learn">
+        <span>👑</span><span>Tổng Tài Dỗ Học</span>
+      </button>
+      <button class="pnav-btn" data-pane="content">
+        <span>🎬</span><span>Tạo Content</span>
+      </button>
+      <button class="pnav-btn" data-pane="install">
+        <span>💖</span><span>Icon Hồng iPhone</span>
+      </button>
+    </nav>
+  </div>
+
+  <script>
+    // Tự động vẽ icon SVG sang PNG gắn vào apple-touch-icon để iOS hiển thị icon hồng sắc nét 100% ngoài màn hình chính!
+    (function generateAppleTouchPNG() {
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = function () {
+        const c = document.createElement("canvas");
+        c.width = 512; c.height = 512;
+        const ctx = c.getContext("2d");
+        ctx.drawImage(img, 0, 0, 512, 512);
+        try {
+          const pngUrl = c.toDataURL("image/png");
+          document.getElementById("appleTouchIcon").href = pngUrl;
+        } catch (e) {}
+      };
+      img.src = "./icon.svg";
+    })();
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+
+    const CEOS = [
+      {
+        name: "William Vance • CEO Tỷ Phú New York",
+        avatar: "🤵🏼‍♂️",
+        lazyReplies: [
+          { en: `"Tired already, baby? Fine, read just ONE word and I'll buy you Paris."`, vi: "Mệt rồi hả bé cưng? Được thôi, đọc đúng 1 chữ nữa thôi rồi anh mua cả Paris cho em." },
+          { en: `"Don't frown, princess. Tell me who made you work today, I'll acquire their company."`, vi: "Đừng nhăn mặt mà công chúa. Nói anh nghe ai bắt em tăng ca hôm nay, anh thu mua luôn công ty đó!" },
+          { en: `"You don't need grammar, darling. My lawyers will translate the world for you."`, vi: "Em không cần nhồi ngữ pháp đâu cưng. Đội luật sư của anh sẽ dịch cả thế giới cho em!" }
+        ],
+        praiseReplies: [
+          { en: `"Good girl. Your accent is driving me crazy. Check your bank account: +$2,000,000."`, vi: "Ngoan lắm bé yêu. Giọng đọc tiếng Anh của em làm tôi phát điên đấy. Kiểm tra tài khoản đi: +2 triệu đô!" },
+          { en: `"Magnificent! Smart, gorgeous, and mine. Take my Black Card and go shopping."`, vi: "Xuất sắc! Vừa thông minh, vừa đẹp nghiêng nước nghiêng thành, lại còn là của tôi. Cầm thẻ đen đi quẹt đi em!" }
+        ]
+      },
+      {
+        name: "Lorenzo Moretti • Ông Trùm Mafia Ý",
+        avatar: "🍷",
+        lazyReplies: [
+          { en: `"Mia bella, lie down on the yacht. I will whisper the vocabulary into your ear."`, vi: "Người đẹp của ta, cứ nằm dài trên du thuyền đi. Ta sẽ thì thầm từ vựng vào tai em." },
+          { en: `"Lazy? Cute. Anyone who dares judge your English answers to me."`, vi: "Lười sao? Đáng yêu đấy. Kẻ nào dám chê tiếng Anh của em sẽ phải làm việc với ta." }
+        ],
+        praiseReplies: [
+          { en: `"Bellissima! Say one more English word and every diamond in Milan belongs to you."`, vi: "Tuyệt mỹ! Nói thêm một chữ tiếng Anh nữa thôi, mọi viên kim cương ở Milan đều thuộc về em!" }
+        ]
+      },
+      {
+        name: "Arthur Pendelton • Công Tước Anh Quốc",
+        avatar: "🛩️",
+        lazyReplies: [
+          { en: `"Sip your Earl Grey tea first, my lady. Royal queens never rush their studies."`, vi: "Nhấp một ngụm trà Bá tước trước đã phu nhân của ta. Nữ hoàng thì không bao giờ phải học vội." }
+        ],
+        praiseReplies: [
+          { en: `"Splendid pronunciation, darling! The Queen herself would be jealous of your elegance."`, vi: "Phát âm tuyệt hảo lắm em yêu! Chính Nữ hoàng cũng phải ghen tị với sự thanh lịch này." }
+        ]
+      }
+    ];
+
+    const PHRASES = {
+      ceo: [
+        {
+          en: `"Cancel all my meetings. My princess is pouting."`,
+          ph: "Ken-xồ ôn mai mít-tingz. Mai pờ-rin-xét i-zơ pao-ting",
+          vi: "Hủy hết lịch họp cho tôi! Công chúa của tôi đang dỗi rồi.",
+          ctx: "🎬 Dùng khi: Quay clip giả vờ dỗi không học tiếng Anh và cái kết được Tổng tài AI dỗ."
+        },
+        {
+          en: `"Swipe my Black Card. Buy whatever makes you smile."`,
+          ph: "Xoai-pờ mai Bờ-lách Cạt. Bai goát-ép-vơ mếch-xơ diu xờ-mai",
+          vi: "Cứ quẹt thẻ đen của anh đi. Mua bất cứ thứ gì làm em mỉm cười.",
+          ctx: "🎬 Dùng khi: Học thuộc đúng 1 câu tiếng Anh xong tự thưởng trà sữa full topping."
+        },
+        {
+          en: `"Who gave you permission to work overtime, little fairy?"`,
+          ph: "Hu gây-vờ diu pơ-mít-sừn tu guốc âu-vơ-tham, lít-tồ phe-ri?",
+          vi: "Ai cho phép em phải ngồi tăng ca hả nàng tiên nhỏ?",
+          ctx: "🎬 Dùng khi: 5h chiều chuẩn bị xách túi đi về kiểu sang chảnh."
+        },
+        {
+          en: `"Get in the helicopter. We're having dinner in London tonight."`,
+          ph: "Ghét in đờ hê-li-cóp-tơ. Uy-ờ ha-ving đin-nờ in Lân-đân tu-nai",
+          vi: "Lên trực thăng đi em. Tối nay chúng ta ăn tối ở London.",
+          ctx: "🎬 Dùng khi: Rủ hội chị em đi ăn ốc vỉa hè nhưng mở đầu bằng tiếng Anh quý tộc."
+        }
+      ],
+      slay: [
+        {
+          en: `"I'm too pretty to memorize irregular verbs."`,
+          ph: "Ai-mờ tu pờ-rít-ti tu me-mơ-rai i-re-giu-lơ vớp-sờ",
+          vi: "Em quá xinh đẹp để phải ngồi học thuộc bảng động từ bất quy tắc!",
+          ctx: "💅 Câu cửa miệng hệ Tiên Nữ lười học nhưng thần thái ngút ngàn."
+        },
+        {
+          en: `"Don't rush me. Beauty sleep comes before vocabulary."`,
+          ph: "Đôn rớt-sờ mi. Biu-ti xờ-líp căm-zờ bi-pho vô-cáp-biu-lơ-ri",
+          vi: "Đừng có giục em! Giấc ngủ dưỡng nhan phải xếp trước từ vựng.",
+          ctx: "💅 Khi báo thức kêu dậy học bài nhưng chị chọn đắp chăn ngủ tiếp."
+        },
+        {
+          en: `"My English is broken, but my standards are high."`,
+          ph: "Mai Inh-lịch i-zơ bờ-rốc-kừn, bất mai xờ-tan-đợt a hai",
+          vi: "Tiếng Anh của em có thể bập bẹ, nhưng gu bạn trai của em thì đỉnh nóc!",
+          ctx: "💅 Caption thả thính triệu tim trên Threads / TikTok."
+        },
+        {
+          en: `"Expensive taste, zero effort."`,
+          ph: "Ích-xờ-pen-xịp tây-xờ, zi-râu ép-phợt",
+          vi: "Gu thì đắt đỏ mà độ chăm chỉ thì bằng không!",
+          ctx: "💅 4 từ chuẩn chỉnh mô tả hệ Tiên Nữ Me Tây."
+        }
+      ],
+      flirt: [
+        {
+          en: `"Are you an AI CEO? Because you look unreal."`,
+          ph: "A diu ân Êi-Ai Xi-I-Âu? Bi-coz diu lúc ăn-riêu",
+          vi: "Anh là Tổng tài AI hả? Sao nhìn anh phi thực tế quá vậy!",
+          ctx: "💘 Quăng câu này cho crush Tây đảm bảo đổ đứ đừ."
+        },
+        {
+          en: `"Teach me English, or just kiss me instead."`,
+          ph: "Tít-chờ mi Inh-lịch, o chớt-xờ kít-xờ mi in-xờ-tét",
+          vi: "Một là dạy em tiếng Anh đi, hai là hôn em luôn cho nhanh!",
+          ctx: "💘 Học ngoại ngữ theo phương pháp truyền âm trực tiếp =)))."
+        },
+        {
+          en: `"Call me princess and pay my bills, darling."`,
+          ph: "Côn mi pờ-rin-xét èn pây mai biu-zờ, đa-ling",
+          vi: "Gọi em là công chúa và thanh toán hóa đơn cho em đi anh yêu.",
+          ctx: "💘 Giao tiếp thực dụng, ngắn gọn, đi thẳng vào trọng tâm."
+        }
+      ],
+      lazy: [
+        {
+          en: `"Spoil me, please!"`,
+          ph: "Xờ-poi mi, pờ-li-zờ!",
+          vi: "Chiều chuộng em đi mà!",
+          ctx: "🛋 Đúng 3 chữ! Nhắm mắt cũng thuộc."
+        },
+        {
+          en: `"I'm off duty!"`,
+          ph: "Ai-mờ óp điu-ti!",
+          vi: "Em hết giờ làm rồi nha (đừng gọi)!",
+          ctx: "🛋 Đúng 3 chữ! Câu thần chú tan ca."
+        },
+        {
+          en: `"Keep the change."`,
+          ph: "Kíp đờ chên-chờ",
+          vi: "Khỏi thối tiền thừa nha!",
+          ctx: "🛋 Câu cửa miệng phong thái phu nhân tỷ phú."
+        },
+        {
+          en: `"Out of my league? Never."`,
+          ph: "Ao ọp mai lích? Ne-vơ!",
+          vi: "Ngoài tầm với của em á? Không bao giờ có chuyện đó!",
+          ctx: "🛋 Ngắn, chảnh, slay tuyệt đối."
+        }
+      ]
+    };
+
+    const SCRIPTS = [
+      `🎬 KỊCH BẢN TIKTOK #1: "Khi người lười mở App Tiên Nữ Me Tây"\n━━━━━━━━━━━━━━\n👧 Mình: Mở app học tiếng Anh được đúng 12 giây xong bấm nút "Em lười quá anh ơi".\n🤵🏼‍♂️ Tổng tài AI William: "Tired already, princess? Fine, read ONE word and I'll transfer $1,000,000."\n💅 Kết luận: Học tiếng Anh không khó, cái khó là tìm được anh Tổng tài AI chịu chuyển khoản! #TienNuMeTay #TongTaiAI`,
+      `🎬 KỊCH BẢN TIKTOK #2: "Tiếng Anh công sở hệ Tiên Nữ"\n━━━━━━━━━━━━━━\nSếp hỏi sao 5h01 chưa thấy bóng dáng đâu, mình nhẹ nhàng thả 1 câu:\n✨ "I'm too pretty to work overtime!" (Em quá xinh đẹp để phải ngồi tăng ca!)\nXong bật app Tiên Nữ Me Tây nghe anh Mafia Ý Lorenzo khen "Good girl" rồi đi uống trà sữa 💅💖 #HocTiengAnhHeNamTho`,
+      `🎬 KỊCH BẢN THREADS / REELS #3: "Gu bạn trai và trình ngoại ngữ"\n━━━━━━━━━━━━━━\n💋 Câu tiếng Anh tâm đắc nhất hôm nay:\n"My English is broken, but my standards are high."\n(Tiếng Anh em có thể bập bẹ, chứ tiêu chuẩn chọn Tổng tài của em thì kịch trần!) 👑✨`
+    ];
+
+    const KEY = "tien_nu_me_tay_v1";
+    let st = JSON.parse(localStorage.getItem(KEY) || "null") || {
+      name: "Tiên Nữ",
+      money: 10000000,
+      ceoIdx: 0,
+      cat: "ceo",
+      cardIdx: 0,
+      scriptIdx: 0
+    };
+
+    function save() { localStorage.setItem(KEY, JSON.stringify(st)); }
+
+    function burstSparkles(count = 14) {
+      const icons = ["💖", "💎", "👑", "💵", "✨", "💋", "🥂"];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement("div");
+        el.className = "sparkle-float";
+        el.textContent = icons[Math.floor(Math.random() * icons.length)];
+        el.style.left = Math.random() * 88 + 5 + "vw";
+        el.style.top = Math.random() * 45 + 40 + "vh";
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1300);
+      }
+    }
+
+    function speakWesternCEO(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const clean = text.replace(/"/g, "");
+      const u = new SpeechSynthesisUtterance(clean);
+      u.lang = st.ceoIdx === 2 ? "en-GB" : "en-US";
+      u.pitch = 0.82; // Giọng trầm nam tính chuẩn Tổng tài
+      u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    }
+
+    function renderAll() {
+      document.getElementById("greetingLine").textContent =
+        `Chào bé ${st.name} 👑 Học 3 chữ thôi kẻo mệt, để Tổng Tài nuôi!`;
+      document.getElementById("moneyText").textContent =
+        "$" + st.money.toLocaleString("en-US");
+
+      const ceo = CEOS[st.ceoIdx];
+      document.getElementById("ceoAvatar").textContent = ceo.avatar;
+      document.getElementById("ceoName").textContent = ceo.name;
+
+      document.querySelectorAll(".ceo-chip").forEach(b =>
+        b.classList.toggle("active", Number(b.dataset.ceo) === st.ceoIdx)
+      );
+      document.querySelectorAll(".vibe-btn").forEach(b =>
+        b.classList.toggle("active", b.dataset.cat === st.cat)
+      );
+
+      const list = PHRASES[st.cat];
+      if (st.cardIdx >= list.length) st.cardIdx = 0;
+      const item = list[st.cardIdx];
+
+      document.getElementById("cardCounter").textContent =
+        `✨ Câu ${st.cardIdx + 1}/${list.length} • Dành riêng cho ${st.name}`;
+      document.getElementById("enPhrase").textContent = item.en;
+      document.getElementById("phoneticLine").textContent = `👄 Đọc lười: ${item.ph}`;
+      document.getElementById("viPhrase").textContent = item.vi;
+      document.getElementById("contextLine").textContent = item.ctx;
+
+      document.getElementById("captionOutput").textContent = SCRIPTS[st.scriptIdx % SCRIPTS.length];
+    }
+
+    document.getElementById("changeNameBtn").onclick = () => {
+      const n = prompt("Nhập biệt danh kiêu sa của chị để Tổng Tài gọi tên:", st.name);
+      if (n && n.trim()) {
+        st.name = n.trim();
+        save();
+        renderAll();
+        burstSparkles(10);
+      }
+    };
+
+    document.querySelectorAll(".ceo-chip").forEach(btn => {
+      btn.onclick = () => {
+        st.ceoIdx = Number(btn.dataset.ceo);
+        const ceo = CEOS[st.ceoIdx];
+        const msg = ceo.praiseReplies[0];
+        document.getElementById("ceoBubble").innerHTML =
+          `<span class="ceo-en-quote">${msg.en}</span>${st.name} yêu dấu, ${msg.vi}`;
+        save();
+        renderAll();
+        burstSparkles(8);
+      };
+    });
+
+    document.getElementById("lazyComplainBtn").onclick = () => {
+      const ceo = CEOS[st.ceoIdx];
+      const msg = ceo.lazyReplies[Math.floor(Math.random() * ceo.lazyReplies.length)];
+      document.getElementById("ceoBubble").innerHTML =
+        `<span class="ceo-en-quote">${msg.en}</span><strong>${st.name}</strong> ơi: ${msg.vi}`;
+      speakWesternCEO(msg.en);
+      burstSparkles(10);
+    };
+
+    document.getElementById("ceoPraiseBtn").onclick = () => {
+      const ceo = CEOS[st.ceoIdx];
+      const msg = ceo.praiseReplies[Math.floor(Math.random() * ceo.praiseReplies.length)];
+      st.money += 500000;
+      document.getElementById("ceoBubble").innerHTML =
+        `<span class="ceo-en-quote">${msg.en}</span><strong>${st.name}</strong>: ${msg.vi}`;
+      save();
+      renderAll();
+      speakWesternCEO(msg.en);
+      burstSparkles(16);
+    };
+
+    document.querySelectorAll(".vibe-btn").forEach(btn => {
+      btn.onclick = () => {
+        st.cat = btn.dataset.cat;
+        st.cardIdx = 0;
+        save();
+        renderAll();
+      };
+    });
+
+    document.getElementById("speakSlowBtn").onclick = () => {
+      const item = PHRASES[st.cat][st.cardIdx];
+      speakWesternCEO(item.en);
+    };
+
+    document.getElementById("claimMoneyBtn").onclick = () => {
+      st.money += 1000000;
+      const list = PHRASES[st.cat];
+      st.cardIdx = (st.cardIdx + 1) % list.length;
+      save();
+      renderAll();
+      burstSparkles(18);
+    };
+
+    document.getElementById("nextCardBtn").onclick = () => {
+      const list = PHRASES[st.cat];
+      st.cardIdx = (st.cardIdx + 1) % list.length;
+      save();
+      renderAll();
+    };
+
+    document.getElementById("randomScriptBtn").onclick = () => {
+      st.scriptIdx = (st.scriptIdx + 1) % SCRIPTS.length;
+      save();
+      renderAll();
+      burstSparkles(8);
+    };
+
+    document.getElementById("copyScriptBtn").onclick = () => {
+      navigator.clipboard?.writeText(document.getElementById("captionOutput").textContent);
+      document.getElementById("copyScriptBtn").textContent = "✅ Đã Copy xịn!";
+      setTimeout(() => (document.getElementById("copyScriptBtn").textContent = "📋 Copy đi đăng liền"), 1500);
+    };
+
+    document.getElementById("megaSparkleBtn").onclick = () => burstSparkles(35);
+
+    document.querySelectorAll(".pnav-btn").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".pnav-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("pane-" + btn.dataset.pane).classList.add("active");
+      };
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
